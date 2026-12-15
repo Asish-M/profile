@@ -15,11 +15,11 @@ I'm a Quality Engineering Architect with 20+ years across test automation, softw
 
 ## Tech stack
 
-**Test automation:** Selenium, Playwright, REST Assured, Cucumber, TestNG, JUnit, JMeter, PACT, OWASP ZAP
-**GenAI & LLM testing:** DeepEval, RAG pipelines, LLM evaluation gates
-**Languages:** Java 17/21, Python, SQL, Groovy
-**Backend:** Spring Boot, Spring Cloud, Microservices, Kafka
-**Cloud & DevOps:** AWS (EKS, S3, SQS), Docker, Kubernetes, Jenkins, SonarQube, Git
+- **Test automation:** Selenium, Playwright, REST Assured, Cucumber, TestNG, JUnit, JMeter, PACT, OWASP ZAP
+- **GenAI & LLM testing:** DeepEval, RAG pipelines, LLM evaluation gates
+- **Languages:** Java 17/21, Python, SQL, Groovy
+- **Backend:** Spring Boot, Spring Cloud, Microservices, Kafka
+- **Cloud & DevOps:** AWS (EKS, S3, SQS), Docker, Kubernetes, Jenkins, SonarQube, Git
 
 ## Highlights
 
